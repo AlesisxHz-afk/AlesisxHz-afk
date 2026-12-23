@@ -86,32 +86,7 @@
     </td>
     <!-- PROYECTO 2 -->
     <td width="50%" valign="top">
-      <h3>🎮 2. E-Commerce Gaming Full Stack</h3>
-      <p><strong>Tienda Gaming</strong> | <em>Arquitectura Desacoplada de Alto Rendimiento</em></p>
-      <p>Solución de comercio electrónico gamer con backend estructurado en <strong>.NET 10</strong> y frontend modular reactivo en <strong>Vue 3</strong> con Vite.</p>
-      <ul>
-        <li><strong>Backend de Alta Velocidad:</strong> Web API en C# utilizando el micro-ORM <strong>Dapper</strong> y <strong>Npgsql</strong> para latencias mínimas.</li>
-        <li><strong>Frontend Dinámico:</strong> Componentes SFC (<code>&lt;script setup&gt;</code>) en Vue 3 con navegación fluida.</li>
-        <li><strong>Documentación & DB:</strong> Endpoints documentados con Swagger/OpenAPI y base de datos relacional.</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/C%23_.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-        <img src="https://img.shields.io/badge/Dapper-0052D4?style=flat-square&logoColor=white" />
-        <img src="https://img.shields.io/badge/Vue.js_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
-        <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" />
-      </p>
-      <p>
-        🔗 <a href="https://github.com/AlesisxHz-afk/TiendaGamingBackend"><strong>Backend (.NET)</strong></a> &nbsp;|&nbsp; 
-        🔗 <a href="https://github.com/AlesisxHz-afk/TiendaGamingFrontend"><strong>Frontend (Vue 3)</strong></a>
-      </p>
-    </td>
-  </tr>
-
-  <!-- PROYECTO 3 -->
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧩 3. Ecosistema Multiplataforma AnimeQuiz</h3>
+      <h3>🧩 2. Ecosistema Multiplataforma AnimeQuiz</h3>
       <p><strong>AnimeQuiz</strong> | <em>FastAPI + Docker + React Web + Android Nativo</em></p>
       <p>Ecosistema integral de trivia interactiva sincronizado entre clientes web y móviles mediante una API centralizada asíncrona y contenerizada.</p>
       <ul>
@@ -132,9 +107,12 @@
         🔗 <a href="https://github.com/AlesisxHz-afk/AnimeQuizMovil"><strong>App Móvil</strong></a>
       </p>
     </td>
-    <!-- PROYECTO 4 -->
-    <td width="50%" valign="top">
-      <h3>🤟 4. Reconocimiento de Lenguaje de Señas</h3>
+  </tr>
+
+  <tr>
+    <!-- PROYECTO 3 -->
+    <td colspan="2" valign="top">
+      <h3>🤟 3. Reconocimiento de Lenguaje de Señas</h3>
       <p><strong>Aplicación Sordo</strong> | <em>Accesibilidad & Computer Vision en Android</em></p>
       <p>Aplicación móvil Android enfocada en la inclusión para la captura, entrenamiento y reconocimiento de gestos de señas en tiempo real.</p>
       <ul>
@@ -168,9 +146,9 @@
 <table>
   <tr>
     <td>
-      <h4>🚀 Desarrollador Full Stack &nbsp;|&nbsp; <strong>Partner Tech</strong> &nbsp;<em><small>(Octubre 2025 – Octubre 2026)</small></em></h4>
+      <h4>🚀 Desarrollador Full Stack &nbsp;|&nbsp; <strong>Partner Tech</strong> &nbsp;<em><small>(Noviembre 2025 – Noviembre 2026)</small></em></h4>
       <ul>
-        <li>Desarrollé funcionalidades frontend con <strong>React</strong>, <strong>HTML</strong> y <strong>CSS</strong>, mediante componentes e interfaces adaptados a los requerimientos del sistema.</li>
+        <li>Desarrollé funcionalidades frontend con <strong>Angular</strong>, <strong>HTML</strong> y <strong>CSS</strong>, mediante componentes e interfaces adaptados a los requerimientos del sistema.</li>
         <li>Implementé servicios backend con <strong>Spring Boot</strong> para la gestión de la lógica de negocio, las validaciones y el procesamiento de información.</li>
         <li>Gestioné bases de datos <strong>PostgreSQL</strong> mediante estructuras relacionales y consultas SQL para los distintos módulos de la aplicación.</li>
       </ul>
@@ -186,9 +164,9 @@
 
 | Área | Tecnologías & Herramientas |
 | :--- | :--- |
-| **Lenguajes de Programación** | <a href="#"><img src="https://skillicons.dev/icons?i=java,ts,js,py,php,cs" alt="Programming Languages" /></a> |
+| **Lenguajes de Programación** | <a href="#"><img src="https://skillicons.dev/icons?i=java,ts,js,py,php" alt="Programming Languages" /></a> |
 | **Frontend** | <a href="#"><img src="https://skillicons.dev/icons?i=angular,react,vue" alt="Frontend" /></a> |
-| **Backend & Frameworks** | <a href="#"><img src="https://skillicons.dev/icons?i=spring,nestjs,fastapi,flask,laravel,dotnet" alt="Backend" /></a> |
+| **Backend & Frameworks** | <a href="#"><img src="https://skillicons.dev/icons?i=spring,nestjs,fastapi,flask,laravel" alt="Backend" /></a> |
 | **Bases de Datos** | <a href="#"><img src="https://skillicons.dev/icons?i=postgres,mysql" alt="Databases" /></a> <img src="https://img.shields.io/badge/SQL_Server-CC292B?style=flat-square&logo=microsoftsqlserver&logoColor=white" height="40" alt="SQL Server" /> |
 
 </div>
@@ -199,8 +177,8 @@
   <summary><b>🔍 Ver Desglose Detallado de Habilidades</b></summary>
   <br/>
   
-  - 🌐 **Lenguajes:** Java, TypeScript, JavaScript, Python, PHP, C#.
-  - ⚙️ **Backend & Frameworks:** Spring Boot, NestJS, FastAPI, Flask, Laravel, .NET.
+  - 🌐 **Lenguajes:** Java, TypeScript, JavaScript, Python, PHP.
+  - ⚙️ **Backend & Frameworks:** Spring Boot, NestJS, FastAPI, Flask, Laravel.
   - 🎨 **Frontend:** Angular, React, Vue.js, HTML, CSS.
   - 🤖 **Machine Learning:** XGBoost, predicción de variables del proceso de distribución.
   - 🗄️ **Bases de Datos:** PostgreSQL, MySQL, SQL Server.
